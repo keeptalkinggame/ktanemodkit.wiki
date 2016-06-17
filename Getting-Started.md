@@ -23,3 +23,7 @@ Copy the entire '\<your_mod_id\>' folder from 'builds/\<your_mod_id\>' to the `m
 ## 5. Run the game
 
 Run the game. After the title screen, you should be prompted with a choice to enable mods. After doing so, you should see the example mods in action. These consist of replacement rooms, replacement sound effects, additional example modules, and even a web service.
+
+## 6. Now you try!
+
+Use the examples as references for implementing your own mods! You can write new Unity scripts and include other managed plugins - the AssetBundler will take care of making sure all the references are preserved when the mod is loaded.
