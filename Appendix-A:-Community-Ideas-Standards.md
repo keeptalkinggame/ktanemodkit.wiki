@@ -1,7 +1,7 @@
 This page shall serve as a way of indicating potential ideas for common standards across community-driven mods.
 
 # Module Type Names
-So that it's easier for mission makers (or other mods that might be looking up for specific modules by type name), please include the type names of any and all modules that your mod bundle includes.
+So that it's easier for mission makers, please include the type names of any and all modules that your mod bundle includes in the description of your mod bundle on Steam Workshop (or any other outlets you are distributing to).
 
 # Making PDF Manuals
 So far, the best way to make PDF manuals for modules is to create an HTML version first (using the example HTML page in the ktanemodkit), then doing a **Print to PDF** inside of [Chrome](www.google.co.uk/chrome). Print to a **US Letter** page size.
