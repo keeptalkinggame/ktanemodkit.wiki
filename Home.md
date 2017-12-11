@@ -1,3 +1,5 @@
-# Keep Talking and Nobody Explodes mod tool kit
+# Keep Talking and Nobody Explodes Mod Tool Kit
 
-Mod support for Keep Talking and Nobody Explodes is currently in development. Here you will find information on how to develop and test mods for the game.
+Welcome to the mod tool kit for Keep Talking and Nobody Explodes! With these scripts and examples, you'll be able to use Unity to create new modules, missions, rooms, and more. If you're using the Steam version of the game, you can even upload your mod to the Steam Workshop for the community to download and play!
+
+Check out the [Getting Started](https://github.com/keeptalkinggame/ktanemodkit/wiki/1.-Getting-Started) page to learn how to get the tools you'll need to make mods.
