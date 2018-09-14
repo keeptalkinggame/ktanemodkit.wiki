@@ -8,9 +8,3 @@ So far, the best way to make PDF manuals for modules is to create an HTML versio
 
 # Component SVG Icons
 To ensure that the manual page you make follows the same ilk of manual pages from the vanilla modules, you should be providing a black-and-white or monochromatic SVG (or line-art) image of your module. You can use software such as [Illustrator](http://www.adobe.com/uk/products/illustrator.html) to edit an existing SVG file, or if you're looking for a free open-source alternative, you could try [Inkscape](https://inkscape.org/en/).
-
-# Harder Modules
-A small standard has started to appear with regards to modules that surpass the difficulty level of the average module.
-
-## Theming
-Currently, harder modules have the same backing texture, but use the [Mobile Diffuse Tint Shader](https://github.com/keeptalkinggame/ktanemodkit/blob/master/Assets/Examples/Assets/Shaders/KT_Mobile-Diffuse-tint.shader) with a tint value of `[R=1.0f, G=0.1f, B=0.1f, A=1.0f]`, to give the module backing a red hue.
